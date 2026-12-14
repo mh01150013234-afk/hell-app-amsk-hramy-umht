@@ -1,13 +1,42 @@
 {
-  "appName": "تطبيق تجربة",
-  "accent": "#7C4DFF",
+  "appName": "امسك حرامي",
+  "accent": "#C62828",
   "logo": null,
   "modules": [
-    {"id": "login", "title": "تسجيل الدخول", "icon": "🔐"},
-    {"id": "chat", "title": "شات", "icon": "💬"},
-    {"id": "gallery", "title": "المعرض", "icon": "🖼️"},
-    {"id": "notifications", "title": "إشعارات", "icon": "🔔"},
-    {"id": "profile", "title": "الملف", "icon": "👤"}
+    {
+      "id": "setup",
+      "title": "ربط التطبيق",
+      "icon": "🔌"
+    },
+    {
+      "id": "chat",
+      "title": "شات",
+      "icon": "💬"
+    },
+    {
+      "id": "notifications",
+      "title": "إشعارات",
+      "icon": "🔔"
+    },
+    {
+      "id": "gallery",
+      "title": "المعرض والكاميرا",
+      "icon": "🖼️"
+    },
+    {
+      "id": "custom-amsk-hramy-ttba",
+      "title": "امسك حرامي تتبع",
+      "icon": "🧩",
+      "custom": {
+        "desc": "تبع وبث",
+        "link": "https://github.com/topics/anti-theft"
+      }
+    }
   ],
-  "settings": {}
+  "settings": {
+    "provisioning": {
+      "url": "https://hell-builder.vercel.app/api/provision",
+      "channel": "telegram"
+    }
+  }
 }
